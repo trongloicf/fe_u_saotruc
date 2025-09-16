@@ -1,0 +1,27 @@
+.cancel-button {
+    background-color: #ff4d4f;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.cancel-button:hover {
+    background-color: #ff7875;
+}
+
+.pay-button {
+    background-color: #0d6efd;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.pay-button:hover {
+    background-color: #0b5ed7;
+}

@@ -1,0 +1,133 @@
+.lookup-container {
+    margin-top: 135px;
+    padding: 20px;
+}
+
+.lookup-container h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.lookup-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.lookup-form input {
+    flex: 1;
+    min-width: 250px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+.lookup-form button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #3498db;
+    border: none;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.lookup-form button:hover {
+    background-color: #2980b9;
+}
+
+.order-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.order-card {
+    padding: 15px 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fafafa;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.order-card h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.order-card ul {
+    margin-top: 5px;
+    padding-left: 20px;
+}
+
+.order-card li {
+    margin-bottom: 4px;
+}
+
+.no-order {
+    text-align: center;
+    color: #888;
+    font-style: italic;
+}
+
+.order-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+    padding-bottom: 20px;
+}
+
+.order-card {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #3498db;
+}
+
+.order-card h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.order-card p {
+    margin: 5px 0;
+    color: #555;
+}
+
+.order-card strong {
+    font-weight: bold;
+    color: #333;
+}
+
+.order-card ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.order-card li {
+    padding: 5px 0;
+    color: #666;
+    font-size: 15px;
+}
+
+.order-card li span {
+    font-weight: bold;
+}
+
+.no-order {
+    font-size: 16px;
+    font-style: italic;
+    color: #e74c3c;
+    text-align: center;
+    margin-top: 30px;
+}

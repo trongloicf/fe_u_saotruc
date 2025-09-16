@@ -1,0 +1,314 @@
+.home-product {
+    margin-bottom: 10px;
+}
+
+.card-products {
+    position: relative;
+    margin-top: 10px;
+    border: 1px solid #eee;
+    border-radius: 2px;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, .1);
+    transition: transform linear 0.1s;
+    will-change: transform;
+    background-color: var(--white-color);
+}
+
+.card-products:hover {
+    box-shadow: 0 1px 20px 0 rgba(0, 0, 0, .1);
+    transform: translateY(-2px);
+}
+
+.card-products__content {
+    border-top: 2px solid transparent;
+    transition: all .25s ease;
+}
+
+.card-products:hover .card-products__content {
+    border-top-color: #f3ca20;
+}
+
+.card-products__img {
+    padding-top: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: top center;
+    border-top-left-radius: 2px;
+    border-top-right-radius: 2px;
+}
+
+.card-products__price {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+.card-products__price-old {
+    text-decoration: line-through;
+    font-size: 15px;
+    /* margin-left: 10px; */
+    color: #666;
+}
+
+.card-products__price-current {
+    font-size: 16px;
+    margin-left: 10px;
+    color: #ee4d2d;
+}
+
+.card-products__favorite {
+    position: absolute;
+    top: 10px;
+    left: -3px;
+    color: var(--primary-color);
+    background-color: currentColor;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.6rem;
+    padding-right: 4px;
+    border-top-right-radius: 2px;
+    border-top-left-radius: 2px;
+    border-bottom-right-radius: 2px;
+}
+
+.card-products__favorite-text {
+    color: var(--white-color);
+    margin: 0 2px 0 5px;
+}
+
+.card-products__favorite::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    border-top: 3px solid currentColor;
+    border-left: 3px solid transparent;
+    filter: brightness(60%);
+}
+
+.card-products__sale {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40px;
+    height: 39px;
+    text-align: center;
+    border-top-right-radius: 2px;
+    background-color: rgba(255, 216, 64, 0.9);
+}
+
+.card-products__sale::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    border-width: 0 20px 4px;
+    border-style: solid;
+    border-color: transparent rgba(255, 216, 64, 0.9);  
+}
+
+.card-products__sale-label {
+    color: var(--white-color);
+    font-size: 14px;
+    line-height: 14px;
+    position: relative;
+    top: 5px;
+}
+
+.card-products__sale-percent {
+    color: #ee4d2d;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 13px;
+    position: relative;
+    top: 5px;
+}
+
+.grid--full-width.home {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.home-product.home {
+    margin-bottom: 24px;
+}
+
+.home-product {
+    overflow: hidden;
+}
+
+.card-products.home {
+    margin-top: 0;
+    border: 1px solid #ddd;
+    border-radius: 0;
+    box-shadow: none;
+    margin-bottom: 10px;
+}
+
+.card-products__img {
+    border-radius: 0;
+}
+
+.card-products.home:hover {
+    box-shadow: none;
+    transform: none;
+}
+
+.header__card-products {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top-right-radius: 2px; 
+}
+
+.title-deal {
+    position: relative;
+    margin: 0;
+    width: auto;
+    color: var(--text-color);
+    background: #f1debc;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    display: inline-block;
+    border-top-right-radius: 2px; 
+
+    border-left: 3px solid;
+    border-color: var(--primary-color);
+    text-transform: uppercase;
+    padding: 2px 80px 2px 30px;
+}
+
+.view-more {
+    text-decoration: none;
+    margin-right: 10px;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 500;
+    margin: 0 5px 0 15px;
+    color: var(--text-color);
+}
+
+.view-more-right {
+    margin-left: 8px;
+    font-size: 12px;
+}
+
+/* Banner Section */
+.banner {
+    position: relative;
+    margin-top: 135px;
+    width: 100%;
+    height: 500px;
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+  
+  .banner__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .banner__overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+  }
+  
+  .banner__content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+  }
+  
+  .banner__title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .banner__description {
+    line-height: 1.6;
+    font-size: 1.7rem;
+    margin-bottom: 15px;
+  }
+  
+  .banner__button {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .banner__button:hover {
+    background-color: #218838;
+  }
+  
+  /* Nút điều hướng */
+  .banner__nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.3);
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10;
+    transition: background 0.3s ease;
+  }
+  
+  .banner__nav:hover {
+    background: rgba(255, 255, 255, 0.6);
+  }
+  
+  .banner__nav.left {
+    left: 20px;
+  }
+  
+  .banner__nav.right {
+    right: 20px;
+  }
+
+  .banner__title::after{
+    content: '';
+    display: block;
+    width: 90px;
+    margin-top: 10px;
+    border-top: 1px solid #49b14d;
+    margin: 10px auto 0;
+  }
+
+.view-product {
+    background-color: #49b14d;
+    border: 2px solid #49b14d;
+    color: #fff;
+    border-radius: 5px;
+    padding: 0 20px;
+    line-height: 36px;
+    font-weight: 600;
+    font-size: 1.4rem;
+    text-decoration: none;
+    height: 40px;
+    display: inline-block;
+}
+
+.cate-top {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(0, 0, 0, .26);
+}
+
+.f-14 {
+    font-size: 1.4rem;
+}
